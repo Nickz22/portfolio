@@ -594,7 +594,8 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
 
 /* Hero: essay badge + impact metric wall */
 #landing .hero{padding-block:clamp(56px,6vw,80px) 88px}
-.hero h1{margin:20px 0 18px}
+#landing .hero h1{font-size:clamp(2.1rem,3.7vw,3.1rem);line-height:1.1;letter-spacing:-.03em;margin:18px 0 16px}
+#landing .hero>div:first-child{max-width:920px}
 .hero-action{margin-top:26px}
 .hx-essay::before{content:"Essay"!important}
 .hx-essay a{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none}
@@ -698,7 +699,6 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
     <a class="brand" href="#top" aria-label="Nicholas Zozaya, portfolio home"><span class="brand-mark"><svg aria-hidden="true"><use href="#mark"/></svg></span>Nicholas Zozaya</a>
     <nav class="top-nav" aria-label="Main navigation">
       <a href="#work" data-nav="work">Work</a>
-      <a href="#about" data-nav="about">About</a>
       <a class="github" href="https://github.com/Nickz22" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
     </nav>
   </div>
@@ -709,8 +709,8 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
     <section class="wrap hero" aria-labelledby="page-title">
       <div>
         <p class="mono kicker hx-essay"><a href="https://www.linkedin.com/pulse/rise-software-factory-nicholas-zozaya-zzz9c/" target="_blank" rel="noopener noreferrer">The rise of the software factory <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a></p>
-        <h1 id="page-title"><span>I run Salesforce</span> <em>like a software factory.</em></h1>
-        <p class="lede">I’m the principal Salesforce engineer at Charlie Health, where 800+ people work in the apps I built every day. Here is what six of those systems do in production.</p>
+        <h1 id="page-title"><span>Nicholas Zozaya</span></h1>
+        <p class="lede">Principal Salesforce engineer at Charlie Health. I build the apps 800+ people work in every day, and the systems that ship and run them.</p>
         <div class="hero-action"><a class="button" href="#work">Explore the work <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a><span class="mono hero-note">6 case studies · 2025–26</span></div>
       </div>
       <nav class="hx-wall" aria-label="Impact by case study"><a href="#five9"><span class="mono hx-case">Five9 Dialer Journeys<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>103→27<small>min</small></strong><span class="hx-cap">Median response to a new inquiry</span></a><a href="#cadence"><span class="mono hx-case">Sales Cadencing<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>700<small></small></strong><span class="hx-cap">Internal users in under a year</span></a><a href="#devops"><span class="mono hx-case">Salesforce DevOps<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>25<small>/wk</small></strong><span class="hx-cap">Production deploys every week</span></a><a href="#cornelius"><span class="mono hx-case">Cornelius for Slack<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>29%<small></small></strong><span class="hx-cap">Support requests resolved without a ticket</span></a><a href="#work-items"><span class="mono hx-case">Work Item Engine<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>480k→7.2M<small>/day</small></strong><span class="hx-cap">Max async throughput, before → after</span></a><a href="#orchestrator"><span class="mono hx-case">LLM Harness<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>173<small></small></strong><span class="hx-cap">Jira tickets shipped without supervision by 4 engineers in 90 days</span></a></nav>
@@ -750,10 +750,6 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
       </div>
     </section>
 
-    <section class="wrap about" id="about" tabindex="-1" aria-labelledby="about-title">
-      <div><p class="mono">About</p><h2 id="about-title">Nicholas Zozaya</h2></div>
-      <div><p>I’m the principal Salesforce engineer at Charlie Health, where I’ve built the applications and systems that 800+ Salesforce users work in every day. I also built the infrastructure behind them: CI/CD, background processing, and an LLM harness that has agents ship code through the same process I would.</p><a href="https://github.com/Nickz22" target="_blank" rel="noopener noreferrer">Find me on GitHub <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a></div>
-    </section>
   </div>
 
   <article class="wrap case-study five9" id="five9" aria-labelledby="five9-title">
