@@ -592,6 +592,27 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
 .op-proof .five9-reach{display:block;line-height:1.5}
 .op-proof .five9-reach strong{margin-right:4px}
 
+/* Hero: essay badge + impact metric wall */
+#landing .hero{padding-block:clamp(56px,6vw,80px) 88px}
+.hero h1{margin:20px 0 18px}
+.hero-action{margin-top:26px}
+.hx-essay::before{content:"Essay"!important}
+.hx-essay a{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none}
+.hx-essay a:hover{color:var(--ink)}
+.hx-wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.hx-wall a{display:flex;flex-direction:column;gap:10px;padding:18px 20px 20px;border:1px solid var(--line);border-radius:12px;
+  background:linear-gradient(180deg,#ffffff0a,#ffffff02);box-shadow:inset 0 1px 0 #ffffff0d;color:inherit;text-decoration:none;transition:border-color .15s,background .15s}
+.hx-wall a:hover{border-color:#ffffff33;background:linear-gradient(180deg,#ffffff10,#ffffff04)}
+.hx-wall strong{display:block;font-family:var(--display);font-weight:600;letter-spacing:-.04em;line-height:1;font-size:clamp(2.2rem,3.4vw,2.9rem);margin-top:4px;
+  background:linear-gradient(180deg,#fff 40%,#ffffffa6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hx-wall small{font-size:.42em;letter-spacing:-.01em;margin-left:3px;color:#8a8f98;-webkit-text-fill-color:#8a8f98}
+.hx-cap{display:block;color:var(--muted);font-size:.86rem;line-height:1.4}
+.hx-case{display:flex;align-items:center;gap:6px;color:#9aa1f2;font-size:.74rem}
+.hx-case .icon{width:12px;height:12px;opacity:0;transition:opacity .15s}
+.hx-wall a:hover .hx-case .icon,.hx-wall a:focus-visible .hx-case .icon{opacity:1}
+@media(max-width:720px){.hx-wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.hx-wall a{padding:16px}
+  .hx-wall strong{font-size:clamp(1.45rem,6.4vw,2rem);display:flex;flex-wrap:wrap;align-items:baseline;column-gap:3px}.hx-wall small{margin-left:0}.hx-cap{font-size:.8rem}}
+
 </style>
 </head>
 <body id="top" class="public-portfolio">
@@ -687,11 +708,12 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   <div id="landing">
     <section class="wrap hero" aria-labelledby="page-title">
       <div>
-        <p class="mono kicker">Principal Salesforce engineer · Charlie Health</p>
-        <h1 id="page-title"><span>I build systems</span> <em>that keep work moving.</em></h1>
-        <p class="lede">At Charlie Health, I built software for Admissions and Support, along with the infrastructure we used to ship and operate it.</p>
+        <p class="mono kicker hx-essay"><a href="https://www.linkedin.com/pulse/rise-software-factory-nicholas-zozaya-zzz9c/" target="_blank" rel="noopener noreferrer">The rise of the software factory <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a></p>
+        <h1 id="page-title"><span>I run Salesforce</span> <em>like a software factory.</em></h1>
+        <p class="lede">I’m the principal Salesforce engineer at Charlie Health, where 800+ people work in the apps I built every day. Here is what six of those systems do in production.</p>
         <div class="hero-action"><a class="button" href="#work">Explore the work <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a><span class="mono hero-note">6 case studies · 2025–26</span></div>
       </div>
+      <nav class="hx-wall" aria-label="Impact by case study"><a href="#five9"><span class="mono hx-case">Five9 Dialer Journeys<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>103→27<small>min</small></strong><span class="hx-cap">Median response to a new inquiry</span></a><a href="#cadence"><span class="mono hx-case">Sales Cadencing<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>700<small></small></strong><span class="hx-cap">Internal users in under a year</span></a><a href="#devops"><span class="mono hx-case">Salesforce DevOps<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>25<small>/wk</small></strong><span class="hx-cap">Production deploys every week</span></a><a href="#cornelius"><span class="mono hx-case">Cornelius for Slack<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>29%<small></small></strong><span class="hx-cap">Support requests resolved without a ticket</span></a><a href="#work-items"><span class="mono hx-case">Work Item Engine<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>480k→7.2M<small>/day</small></strong><span class="hx-cap">Max async throughput, before → after</span></a><a href="#orchestrator"><span class="mono hx-case">LLM Harness<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>173<small></small></strong><span class="hx-cap">Jira tickets shipped without supervision by 4 engineers in 90 days</span></a></nav>
       
     </section>
 
@@ -1105,9 +1127,9 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
     <dl class="story">
       <div><dt class="mono">The requirement</dt><dd>Engineers and admins needed to contribute at the same standard of quality and throughput. With one-off AI sessions, the instructions, checks, and handoffs depended on who was running them.</dd></div>
       <div><dt class="mono">What we built</dt><dd>We built an LLM harness that lets teams configure the model, tools, inputs, and completion checks for each step. The harness runs independent steps in parallel, checks outputs before advancing, and pauses for a human decision when the workflow calls for one.</dd></div>
-      <div><dt class="mono">What changed</dt><dd>Engineers and admins got the same workflow, review gates, and execution capacity for the work they were authorized to do. Teams reused the harness for pull request review, regression testing, engineering ticket delivery, and Slack support.</dd></div>
+      <div><dt class="mono">What changed</dt><dd>Engineers and admins got the same workflow, review gates, and execution capacity for the work they were authorized to do. Teams reused the harness for pull request review, regression testing, engineering ticket delivery, and Slack support. Over the past 90 days, <strong>4 engineers</strong> used it to take <strong>173 Jira tickets</strong> from requirements to green CI without supervision.</dd></div>
     </dl>
-    <p class="evidence-note"><strong>How I measured it:</strong> Successful runs recorded in Salesforce from November 3 to December 2, 2026, grouped by what each program does. A ticket counts once its delivery run finished every step, including green CI. A pull request can be reviewed more than once as new commits arrive. The count of people comes from Cornelius’s Datadog logs, which are kept for about 15 days, so it covers a shorter window.</p>
+    <p class="evidence-note"><strong>How I measured it:</strong> Successful runs recorded in Salesforce from November 3 to December 2, 2026, grouped by what each program does. A ticket counts once its delivery run finished every step, including green CI. A pull request can be reviewed more than once as new commits arrive. The count of people comes from Cornelius’s Datadog logs, which are kept for about 15 days, so it covers a shorter window. The 90-day figures cover September 4 to December 3: distinct tickets whose delivery run succeeded, and the distinct engineers who started those runs.</p>
     <section class="op-evidence" aria-labelledby="op-evidence-title">
       <header class="five9-section-head">
         <div><p class="mono">Production run · Code Budget Pilot v10</p><h2 id="op-evidence-title">The LLM harness in action</h2></div>
