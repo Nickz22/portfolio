@@ -335,7 +335,7 @@ main{display:block}
 .devops .workflow-detail-list li{grid-template-columns:2.3rem minmax(0,1fr) minmax(0,max-content)}
 @media(max-width:840px){.devops-diagram img{max-width:492px}}
 @media(max-width:590px){.devops .workflow-detail-list li{grid-template-columns:1.9rem minmax(0,1fr) auto}}
-/* Cornelius for Slack */
+/* LLM-enabled Slack support bot */
 .cornelius-metrics dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
 .cornelius-metrics dl div{display:grid;grid-template-rows:auto 1fr;align-items:start;gap:3px}
 .cornelius-metrics dl div + div{border-left:1px solid var(--wash-line);padding-left:14px}
@@ -806,7 +806,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
         <h1 id="page-title"><span>Nicholas Zozaya</span></h1>
         <p class="lede">As principal engineer at Charlie Health, I lead the design and implementation of business applications serving more than 800 daily active users. My decade in Salesforce engineering includes six years at three independent software vendors, where I built products for sales teams, healthcare practices, and network planners.</p>
       </div>
-      <nav class="hx-wall" aria-label="Impact by case study"><a href="#five9"><span class="mono hx-case">Five9 Dialer Journeys<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>103→27<small>min</small></strong><span class="hx-cap">Median response to a new inquiry</span></a><a href="#cadence"><span class="mono hx-case">Sales Cadencing<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>700<small></small></strong><span class="hx-cap">Internal users in under a year</span></a><a href="#devops"><span class="mono hx-case">End-to-End Salesforce CI/CD Pipeline<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>25<small>/wk</small></strong><span class="hx-cap">Production deploys every week</span></a><a href="#cornelius"><span class="mono hx-case">Cornelius for Slack<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>29%<small></small></strong><span class="hx-cap">Support requests resolved without a ticket</span></a><a href="#work-items"><span class="mono hx-case">Work Item Engine<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>480k→7.2M<small>/day</small></strong><span class="hx-cap">Max async throughput, before → after</span></a><a href="#orchestrator"><span class="mono hx-case">LLM Harness<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>173<small></small></strong><span class="hx-cap">Jira tickets shipped by 4 engineers in 90 days, unsupervised after intake</span></a>
+      <nav class="hx-wall" aria-label="Impact by case study"><a href="#five9"><span class="mono hx-case">Five9 Dialer Journeys<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>103→27<small>min</small></strong><span class="hx-cap">Median response to a new inquiry</span></a><a href="#cadence"><span class="mono hx-case">Sales Cadencing<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>700<small></small></strong><span class="hx-cap">Internal users in under a year</span></a><a href="#devops"><span class="mono hx-case">End-to-End Salesforce CI/CD Pipeline<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>25<small>/wk</small></strong><span class="hx-cap">Production deploys every week</span></a><a href="#cornelius"><span class="mono hx-case">LLM-enabled Slack support bot<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>29%<small></small></strong><span class="hx-cap">Support requests resolved without a ticket</span></a><a href="#work-items"><span class="mono hx-case">Work Item Engine<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>480k→7.2M<small>/day</small></strong><span class="hx-cap">Max async throughput, before → after</span></a><a href="#orchestrator"><span class="mono hx-case">LLM Harness<svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><strong>173<small></small></strong><span class="hx-cap">Jira tickets shipped by 4 engineers in 90 days, unsupervised after intake</span></a>
         <a href="#cdc-api-consolidation">
           <span class="mono hx-case">Salesforce API call consolidation <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span>
           <strong>18%</strong>
@@ -877,7 +877,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
             </a>
             <a class="project-card cornelius" href="#cornelius">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-cornelius"/></svg></div>
-              <div class="project-copy"><span class="mono">10 / Support</span><h4>Cornelius for Slack</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>A Slack assistant for cross-system questions and routine Salesforce support. It resolves about 3 in 10 support requests without a ticket.</p></div>
+              <div class="project-copy"><span class="mono">10 / Support</span><h4>LLM-enabled Slack support bot</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Cornelius investigates questions across systems and handles routine Salesforce support. It resolves about 3 in 10 support requests without a ticket.</p></div>
             </a>
             <a class="project-card orchestrator" href="#orchestrator">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-orchestrator"/></svg></div>
@@ -1175,7 +1175,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
     </dl>
     <nav class="case-pagination" aria-label="Other case studies">
       <a href="#guided-selling"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg><span><span class="mono">Previous</span><span class="direction-title">Guided Selling</span></span></a>
-      <a href="#cornelius" class="next"><span><span class="mono">Next project</span><span class="direction-title">Cornelius for Slack</span></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></a>
+      <a href="#cornelius" class="next"><span><span class="mono">Next project</span><span class="direction-title">LLM-enabled Slack support bot</span></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></a>
     </nav>
   </article>
 
@@ -1275,7 +1275,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   <article class="wrap case-study cornelius" id="cornelius" aria-labelledby="cornelius-title">
     <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">10 / 15</span></nav>
     <header class="case-hero">
-      <div><p class="mono case-kicker">Slack assistant · Salesforce support</p><h1 class="case-title" id="cornelius-title" tabindex="-1">Cornelius for Slack</h1><p class="case-lede">I built a Slack bot that investigates questions in channels and handles routine Salesforce support in direct messages.</p></div>
+      <div><p class="mono case-kicker">Slack assistant · Salesforce support</p><h1 class="case-title" id="cornelius-title" tabindex="-1">LLM-enabled Slack support bot</h1><p class="case-lede">I built Cornelius to investigate questions in Slack channels and handle routine Salesforce support in direct messages.</p></div>
       <figure class="case-figure cornelius-metrics">
         <div class="case-figure-art"><svg aria-hidden="true"><use href="#art-cornelius"/></svg></div>
         <figcaption>
@@ -1487,7 +1487,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
       </ol>
     </section>
     <nav class="case-pagination" aria-label="Other case studies">
-      <a href="#cornelius"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg><span><span class="mono">Previous</span><span class="direction-title">Cornelius for Slack</span></span></a>
+      <a href="#cornelius"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg><span><span class="mono">Previous</span><span class="direction-title">LLM-enabled Slack support bot</span></span></a>
       <a href="#marketing" class="next"><span><span class="mono">Next project</span><span class="direction-title">Marketing attribution</span></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></a>
     </nav>
   </article>
