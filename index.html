@@ -894,7 +894,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
             </a>
             <a class="project-card workflow-study" href="#email-activity">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-email-activity"/></svg></div>
-              <div class="project-copy"><span class="mono">13 / Sales engagement</span><h4>Real-time email activity monitoring</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Nylas reports email opens back to Salesforce, so reps can see activity on the lead or opportunity they’re following.</p></div>
+              <div class="project-copy"><span class="mono">13 / Sales engagement</span><h4>Real-time email activity monitoring</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Nylas tracks email opens, link clicks, and replies in real time on the Salesforce lead or opportunity.</p></div>
             </a>
             <a class="project-card workflow-study" href="#remote-weight-monitoring">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-remote-weight"/></svg></div>
@@ -1615,31 +1615,31 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   <article class="wrap case-study workflow-study" id="email-activity" aria-labelledby="email-activity-title">
     <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">13 / 15</span></nav>
     <header class="case-hero">
-      <div><p class="mono case-kicker">Sales engagement</p><h1 class="case-title" id="email-activity-title" tabindex="-1">Real-time email activity monitoring</h1><p class="case-lede">Sales reps send emails from Salesforce and plan their next conversation on a lead or opportunity. I connected Nylas to those records so a rep could see when an email registered an open, right where they would follow up.</p></div>
+      <div><p class="mono case-kicker">Sales engagement</p><h1 class="case-title" id="email-activity-title" tabindex="-1">Real-time email activity monitoring</h1><p class="case-lede">I integrated Nylas email tracking into Salesforce so reps could see, in real time, when a recipient opened a message, clicked a link, or replied. Each event appeared on the lead or opportunity associated with the email.</p></div>
       <figure class="case-figure">
         <div class="case-figure-art">
-          <svg viewBox="0 0 340 124" role="img" aria-label="An HTML email goes out and its open event returns to the sales record">
+          <svg viewBox="0 0 340 124" role="img" aria-label="An HTML email goes out and engagement events return to the sales record">
             <use href="#art-email-activity" width="340" height="114"/>
-            <g class="diagram-labels" text-anchor="middle"><text x="68" y="119">HTML email</text><text x="174" y="119">Open event</text><text x="279" y="119">Sales record</text></g>
+            <g class="diagram-labels" text-anchor="middle"><text x="68" y="119">HTML email</text><text x="174" y="119">Engagement</text><text x="279" y="119">Sales record</text></g>
           </svg>
         </div>
-        <figcaption><strong>From the inbox back to the record</strong><span>Salesforce sends the message through the Nylas REST API. Open activity comes back through a webhook.</span></figcaption>
+        <figcaption><strong>From the inbox back to the record</strong><span>Salesforce sends the email through the Nylas REST API. Nylas reports engagement through a webhook.</span></figcaption>
       </figure>
     </header>
     <section class="case-journey" aria-labelledby="email-activity-flow-title">
       <header class="five9-section-head">
-        <div><p class="mono">System diagram</p><h2 id="email-activity-flow-title">How an email open reaches Salesforce</h2></div>
-        <a class="text-link" href="assets/email-activity/email-activity.excalidraw" download><svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg> Download Excalidraw file</a>
+        <div><p class="mono">System diagram</p><h2 id="email-activity-flow-title">How email activity reaches Salesforce</h2></div>
+        <a class="text-link" href="assets/email-activity/email-engagement.excalidraw" download><svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg> Download Excalidraw file</a>
       </header>
       <picture>
-        <source media="(max-width: 960px)" srcset="assets/email-activity/email-activity-mobile.webp" width="1206" height="2640">
-        <img src="assets/email-activity/email-activity.webp" width="3570" height="870" loading="lazy" decoding="async" alt="Salesforce sends the HTML body and recipient to the Nylas REST API. Nylas adds a tracking pixel and sends the email. When the recipient’s mail client requests the pixel, Nylas reports the open through a webhook. The receiver publishes a Salesforce platform event, and a subscriber updates the lead or opportunity associated with the original email.">
+        <source media="(max-width: 960px)" srcset="assets/email-activity/email-engagement-mobile.webp" width="1206" height="2766">
+        <img src="assets/email-activity/email-engagement.webp" width="3570" height="996" loading="lazy" decoding="async" alt="Salesforce sends an HTML email through Nylas. A pixel load signals an open, a tracked link signals a click, and an incoming reply is detected in the thread. Nylas webhooks feed Salesforce platform events that update the lead or opportunity associated with the email.">
       </picture>
     </section>
     <dl class="story">
-      <div><dt class="mono">The outbound message</dt><dd>Salesforce passed the recipient and HTML body to Nylas over REST. Nylas embedded a tracking pixel before sending the email.</dd></div>
-      <div><dt class="mono">The open signal</dt><dd>When the recipient’s mail client requested the pixel, Nylas registered an open and sent a webhook notification for that message. <a class="text-link" href="https://developer.nylas.com/docs/v3/email/message-tracking/" target="_blank" rel="noopener noreferrer">Nylas tracking reference <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a></dd></div>
-      <div><dt class="mono">The Salesforce update</dt><dd>The webhook receiver published a platform event. Its subscriber updated the lead or opportunity associated with the original email, keeping the open attached to the right sales conversation.</dd></div>
+      <div><dt class="mono">Sending tracked email</dt><dd>Salesforce passed the recipient and HTML body to the Nylas REST API with tracking enabled. Nylas embedded a tracking pixel and rewrote the links before sending the message.</dd></div>
+      <div><dt class="mono">Opens, clicks, and replies</dt><dd>Nylas recorded an open when the mail client loaded the pixel, a click when a recipient followed a tracked link, and a reply when a response arrived in the email thread. <a class="text-link" href="https://developer.nylas.com/docs/v3/email/message-tracking/" target="_blank" rel="noopener noreferrer">Nylas tracking reference <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a></dd></div>
+      <div><dt class="mono">Updating the sales record</dt><dd>Each Nylas webhook notification triggered a Salesforce platform event. A subscriber recorded the activity on the lead or opportunity tied to the original email, where the rep could use it to guide follow-up.</dd></div>
     </dl>
     <nav class="case-pagination" aria-label="Other case studies"><a href="#marketing"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg><span><span class="mono">Previous</span><span class="direction-title">Marketing attribution</span></span></a><a href="#remote-weight-monitoring" class="next"><span><span class="mono">Next project</span><span class="direction-title">Remote weight monitoring in Salesforce</span></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></a></nav>
   </article>
