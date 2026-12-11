@@ -638,6 +638,15 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
 #landing .hero{row-gap:32px}#landing .hx-wall{margin-top:0}
 </style>
 <link rel="stylesheet" href="companies.css">
+<style id="appraisal-study">
+.appraisal-demo video{aspect-ratio:16/10}
+.appraisal-chapters{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0}
+.appraisal-chapters button{display:inline-flex;align-items:baseline;gap:8px;font:inherit;font-size:.84rem;line-height:1.2;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
+.appraisal-chapters button:hover{border-color:var(--line-strong)}
+.appraisal-chapters .mono{color:var(--muted);font-size:.68rem}
+.appraisal-system .op-legend .k-sc{fill:#122019;stroke:#4cb782;stroke-dasharray:3 2}
+@media print{.appraisal-chapters{display:none}}
+</style>
 </head>
 <body id="top" class="public-portfolio">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -816,6 +825,19 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
       <path d="M111 27h30m-19 8h13m91 47h29m-25 8h11" opacity=".45"/>
     </g>
   </symbol>
+  <symbol id="art-appraisal" viewBox="0 0 340 114">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="40" y="24" width="78" height="66" rx="7" fill="var(--wash)" stroke-width="1.5"/>
+      <path d="M51 39h34m-34 13h52m-52 13h40m-40 13h47" opacity=".7"/>
+      <path d="M124 57h26m-6-5 6 5-6 5" stroke-width="1.6"/>
+      <circle cx="176" cy="57" r="21" fill="var(--wash)" stroke-width="1.5"/>
+      <path d="m164 65 8-10 6 5 10-12" stroke-width="1.8"/>
+      <path d="M202 57h26m-6-5 6 5-6 5" stroke-width="1.6"/>
+      <path d="M236 22h44l18 18v52h-62Z" fill="var(--wash)" stroke-width="1.5"/><path d="M280 22v18h18"/>
+      <path d="M247 56h40m-40 12h40m-40 12h26" opacity=".7"/>
+      <path d="M152 96h48" opacity=".45"/>
+    </g>
+  </symbol>
 </svg>
 
 <a class="skip" href="#main-content">Skip to content</a>
@@ -891,7 +913,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
         </section>
         <section class="work-group" aria-labelledby="group-agents">
           <h3 id="group-agents">Agents</h3>
-          <div class="project-grid">
+          <div class="project-grid project-grid-pairs">
             <a class="project-card workflow-study" href="#ai-chatbot">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-ai-chatbot"/></svg></div>
               <div class="project-copy"><span class="mono">09 / Conversational analytics</span><h4>Salesforce AI chatbot</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>One chat command compares Google and Meta ad spend with the number of patients who enroll, reach each stage, and complete a program.</p></div>
@@ -904,6 +926,10 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-orchestrator"/></svg></div>
               <div class="project-copy"><span class="mono">11 / Engineering</span><h4>Coding Agent Orchestrator</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Coordinates coding agents, automated review, and CI checks from ticket to pull request. In 90 days, four engineers used it to take 173 Jira tickets from clarified requirements to passing CI.</p></div>
             </a>
+            <a class="project-card workflow-study" href="#equipment-appraisal">
+              <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-appraisal"/></svg></div>
+              <div class="project-copy"><span class="mono">12 / Valuation</span><h4>Equipment appraisal workbench</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Takes an appraisal from the customer’s equipment list to the Word report. Claude reviews every comp with web search, and the appraiser sets each value.</p></div>
+            </a>
           </div>
         </section>
         <section class="work-group" aria-labelledby="group-integrations">
@@ -911,15 +937,15 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
           <div class="project-grid">
             <a class="project-card workflow-study" href="#marketing">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-marketing"/></svg></div>
-              <div class="project-copy"><span class="mono">12 / Practice growth</span><h4>Marketing attribution</h4><span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><p>Campaign and ad set IDs captured on the intake form connect prospect outcomes to ad spend in Salesforce.</p></div>
+              <div class="project-copy"><span class="mono">13 / Practice growth</span><h4>Marketing attribution</h4><span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><p>Campaign and ad set IDs captured on the intake form connect prospect outcomes to ad spend in Salesforce.</p></div>
             </a>
             <a class="project-card workflow-study" href="#email-activity">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-email-activity"/></svg></div>
-              <div class="project-copy"><span class="mono">13 / Sales engagement</span><h4>Real-time email activity monitoring</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Nylas tracks email opens, link clicks, and replies in real time on the Salesforce lead or opportunity.</p></div>
+              <div class="project-copy"><span class="mono">14 / Sales engagement</span><h4>Real-time email activity monitoring</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Nylas tracks email opens, link clicks, and replies in real time on the Salesforce lead or opportunity.</p></div>
             </a>
             <a class="project-card workflow-study" href="#remote-weight-monitoring">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-remote-weight"/></svg></div>
-              <div class="project-copy"><span class="mono">14 / Patient experience</span><h4>Remote weight monitoring in Salesforce</h4><span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><p>A connected scale sends home weigh-ins to Salesforce so patients and care teams can track weight between visits.</p></div>
+              <div class="project-copy"><span class="mono">15 / Patient experience</span><h4>Remote weight monitoring in Salesforce</h4><span class="card-arrow" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></span><p>A connected scale sends home weigh-ins to Salesforce so patients and care teams can track weight between visits.</p></div>
             </a>
           </div>
         </section>
@@ -928,7 +954,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
           <div class="project-grid project-grid-pairs">
             <a class="project-card workflow-study" href="#gis-link">
               <div class="project-visual"><svg class="card-art" aria-hidden="true"><use href="#art-gis-link"/></svg></div>
-              <div class="project-copy"><span class="mono">15 / Geospatial engineering</span><h4>GIS Link</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Brought ArcGIS network designs into Salesforce and sent field changes back, so customers could keep their existing design tools.</p></div>
+              <div class="project-copy"><span class="mono">16 / Geospatial engineering</span><h4>GIS Link</h4><span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#arrow-up"/></svg></span><p>Brought ArcGIS network designs into Salesforce and sent field changes back, so customers could keep their existing design tools.</p></div>
             </a>
           </div>
         </section>
@@ -938,7 +964,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </div>
 
   <article class="wrap case-study five9" id="five9" aria-labelledby="five9-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">06 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">06 / 16</span></nav>
     <header class="case-hero five9-intro">
       <div>
         <p class="mono case-kicker">Admissions · Salesforce + Five9</p>
@@ -1041,7 +1067,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study cadence" id="cadence" aria-labelledby="cadence-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">07 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">07 / 16</span></nav>
     <header class="case-hero cadence-intro">
       <div><p class="mono case-kicker">Admissions · Internal product</p><h1 class="case-title" id="cadence-title" tabindex="-1">Sales Cadencing Application</h1><p class="case-lede">I built a Salesforce app that turns outreach rules into a daily task queue. Managers design the sequence, and counselors see the next action when it’s due.</p></div>
       <aside class="five9-proof cadence-proof" aria-labelledby="cadence-impact">
@@ -1134,7 +1160,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study workflow-study" id="ai-chatbot" aria-labelledby="ai-chatbot-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">09 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">09 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Conversational analytics</p><h1 class="case-title" id="ai-chatbot-title" tabindex="-1">Salesforce AI chatbot</h1><p class="case-lede">A practice can see what it spent on ads. The harder question is which channel brought patients into a program and how far they got. I built an AI assistant in Salesforce that answers that question with a live scorecard.</p></div>
       <figure class="case-figure">
@@ -1202,7 +1228,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study devops" id="devops" aria-labelledby="devops-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">03 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">03 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Engineering · GitHub Actions</p><h1 class="case-title" id="devops-title" tabindex="-1">End-to-End Salesforce CI/CD Pipeline</h1><p class="case-lede">I built the Salesforce release pipeline end to end, from pull request validation to verified production deployment.</p></div>
       <figure class="case-figure devops-metrics">
@@ -1261,7 +1287,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study devops" id="apex-test-selection" aria-labelledby="apex-test-selection-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">04 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">04 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Python · Pull request validation</p><h1 class="case-title" id="apex-test-selection-title" tabindex="-1">Dependency-based Apex test selection</h1><p class="case-lede">The median pull request build took 180 minutes. I wrote a Python script that used the Git diff and Apex class references to choose which tests to run. Median build time fell to 18 minutes.</p></div>
       <figure class="case-figure devops-metrics">
@@ -1295,7 +1321,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study cornelius" id="cornelius" aria-labelledby="cornelius-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">10 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">10 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Slack assistant · Salesforce support</p><h1 class="case-title" id="cornelius-title" tabindex="-1">LLM-enabled Slack support bot</h1><p class="case-lede">I built Cornelius to investigate questions in Slack channels and handle routine Salesforce support in direct messages.</p></div>
       <figure class="case-figure cornelius-metrics">
@@ -1346,7 +1372,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study workitems" id="work-items" aria-labelledby="work-items-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">01 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">01 / 16</span></nav>
     <header class="case-hero workitem-intro">
       <div><p class="mono case-kicker">Reliability · Event processing</p><h1 class="case-title" id="work-items-title" tabindex="-1">Work Item Engine</h1><p class="case-lede">I built a shared engine that runs Salesforce background work on parallel platform event processors instead of queued Apex jobs. Each request has a saved record, so the engine can recover stalled work even if the event never arrives.</p></div>
       <aside class="five9-proof cadence-proof workitem-proof" aria-labelledby="workitem-impact">
@@ -1398,7 +1424,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study workflow-study" id="cdc-api-consolidation" aria-labelledby="cdc-api-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">02 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">02 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Platform · Change Data Capture</p><h1 class="case-title" id="cdc-api-title" tabindex="-1">Salesforce API call consolidation</h1><p class="case-lede">We cut Salesforce API calls by 18% over a rolling 24-hour window by changing how one subscriber handled Account and Opportunity changes. With a daily budget of 3.3 million calls, that freed up capacity for other integrations.</p></div>
       <figure class="case-figure devops-metrics">
@@ -1422,7 +1448,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study orchestrator" id="orchestrator" aria-labelledby="orchestrator-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">11 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">11 / 16</span></nav>
     <header class="case-hero op-intro">
       <div><p class="mono case-kicker">Engineering · Orchestrator Programs</p><h1 class="case-title" id="orchestrator-title" tabindex="-1">Coding Agent Orchestrator</h1><p class="case-lede">I built an orchestrator that takes Jira tickets from clarified requirements to passing CI. It coordinates coding agents, automated review, and repair loops, with people making decisions at defined points in the workflow.</p></div>
       <aside class="five9-proof cadence-proof op-proof" aria-labelledby="op-impact">
@@ -1512,11 +1538,108 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
     </section>
     <nav class="case-pagination" aria-label="Other case studies">
       <a href="#cornelius"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg><span><span class="mono">Previous</span><span class="direction-title">LLM-enabled Slack support bot</span></span></a>
+      <a href="#equipment-appraisal" class="next"><span><span class="mono">Next project</span><span class="direction-title">Equipment appraisal workbench</span></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></a>
+    </nav>
+  </article>
+  <article class="wrap case-study workflow-study appraisal" id="equipment-appraisal" aria-labelledby="appraisal-title">
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">12 / 16</span></nav>
+    <header class="case-hero">
+      <div><p class="mono case-kicker">Valuation · FastAPI, Snowflake, Claude</p><h1 class="case-title" id="appraisal-title" tabindex="-1">Equipment appraisal workbench</h1><p class="case-lede">An appraisal firm values heavy equipment for lenders, one machine at a time. I took over its internal comps tool and rebuilt the appraiser’s side around the ten steps of a job. The software suggests a value and keeps the evidence. Claude gives a second read. The appraiser sets every number.</p></div>
+      <figure class="case-figure">
+        <div class="case-figure-art"><svg aria-hidden="true"><use href="#art-appraisal"/></svg></div>
+        <figcaption><strong>7 of 10 steps</strong><span>From the customer’s equipment list to the Word report, seven steps of an appraisal run in the app. The other three happen in the field and at signing.</span></figcaption>
+      </figure>
+    </header>
+    <section class="chatbot-demo appraisal-demo" aria-labelledby="appraisal-demo-title">
+      <header class="five9-section-head"><div><p class="mono">End-to-end recording</p><h2 id="appraisal-demo-title">From equipment list to report</h2></div><p>One job, start to finish, on a development copy with a made-up customer.</p></header>
+      <video controls playsinline preload="metadata" poster="assets/appraisal/appraisal-job.jpg" aria-label="An appraisal job recorded from the uploaded equipment list to the downloaded Word report, with captions on screen">
+        <source src="assets/appraisal/appraisal-job.mp4" type="video/mp4">
+        <a href="assets/appraisal/appraisal-job.mp4">Open the recording</a>
+      </video>
+      <ol class="appraisal-chapters" aria-label="Jump to a part of the recording">
+        <li><button type="button" data-t="3.6"><span class="mono">0:03</span>Home</button></li>
+        <li><button type="button" data-t="15.5"><span class="mono">0:15</span>Bring in the list</button></li>
+        <li><button type="button" data-t="86.7"><span class="mono">1:26</span>Work a machine</button></li>
+        <li><button type="button" data-t="108.8"><span class="mono">1:48</span>AI review starts</button></li>
+        <li><button type="button" data-t="177.3"><span class="mono">2:57</span>Review result</button></li>
+        <li><button type="button" data-t="206.2"><span class="mono">3:26</span>Ask about a comp</button></li>
+        <li><button type="button" data-t="234.7"><span class="mono">3:54</span>Check the job</button></li>
+        <li><button type="button" data-t="247.0"><span class="mono">4:07</span>Export</button></li>
+        <li><button type="button" data-t="259.9"><span class="mono">4:19</span>Write the report</button></li>
+        <li><button type="button" data-t="295.8"><span class="mono">4:55</span>Final values</button></li>
+        <li><button type="button" data-t="315.9"><span class="mono">5:15</span>What it learned</button></li>
+      </ol>
+      <p class="evidence-note">Development copy · Sample data. The equipment list, customer, lender and appraisers are made up. The firm’s past appraisals are shown with altered names and values, and the names of the auction and listing sites are replaced. The sales themselves are real public results. Waits for background work are cut: about a minute and a half of valuing, review and drafting.</p>
+    </section>
+    <section class="five9-architecture appraisal-architecture" aria-labelledby="appraisal-architecture-title">
+      <header class="five9-section-head"><div><p class="mono">System design</p><h2 id="appraisal-architecture-title">How it works</h2></div><p>Values come from rules over recorded sales. The model reads the same evidence and says what it would check.</p></header>
+      <figure class="five9-diagram op-states appraisal-system" aria-labelledby="appraisal-system-title" aria-describedby="appraisal-system-description">
+        <figcaption class="mono"><span id="appraisal-system-title">Appraisal workbench · System design</span></figcaption>
+        <div class="op-states-scroll">
+          <svg viewBox="0 0 1000 566" role="presentation" focusable="false">
+            <defs><marker id="appraisal-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="currentColor"/></marker></defs>
+            <g class="op-edges" fill="none" stroke="currentColor" stroke-width="1.4" marker-end="url(#appraisal-arrow)">
+              <path d="M500 82V108" marker-start="url(#appraisal-arrow)"/>
+              <path d="M125 166V196"/><path d="M375 166V196"/><path d="M625 166V196"/><path d="M875 166V196"/>
+              <path d="M265 234H239"/><path d="M485 234H511"/>
+              <path d="M165 430V388"/><path d="M500 430V388"/><path d="M835 430V388" marker-start="url(#appraisal-arrow)"/>
+            </g>
+            <g class="op-writes" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4">
+              <path d="M125 274V328"/><path d="M375 274V328"/><path d="M625 274V328"/><path d="M875 274V328"/>
+            </g>
+            <g class="op-edge-labels">
+              <text x="512" y="99">JSON over HTTPS</text>
+              <text x="133" y="306">reads and writes</text>
+              <text x="173" y="414">on a schedule</text>
+              <text x="508" y="414">after signing</text>
+              <text x="843" y="414">daily</text>
+            </g>
+            <g class="op-node is-human"><rect x="300" y="20" width="400" height="60" rx="10"/><text x="500" y="46" text-anchor="middle">Appraiser · single-page app</text><text class="op-sub" x="500" y="65" text-anchor="middle">ten-step job path, evidence beside every value</text></g>
+            <g class="op-node"><rect x="15" y="110" width="970" height="56" rx="10"/><text x="500" y="134" text-anchor="middle">FastAPI on Azure App Service</text><text class="op-sub" x="500" y="153" text-anchor="middle">Microsoft sign-in · one endpoint family per job, line and comp</text></g>
+            <g class="op-node"><rect x="15" y="198" width="222" height="76" rx="10"/><text x="126" y="225" text-anchor="middle">Value engine</text><text class="op-sub" x="126" y="245" text-anchor="middle">match tiers, outlier floor,</text><text class="op-sub" x="126" y="261" text-anchor="middle">evidence score 1 to 5</text></g>
+            <g class="op-node"><rect x="265" y="198" width="220" height="76" rx="10"/><text x="375" y="225" text-anchor="middle">Background worker</text><text class="op-sub" x="375" y="245" text-anchor="middle">valuations, reviews, drafts,</text><text class="op-sub" x="375" y="261" text-anchor="middle">progress shown as it runs</text></g>
+            <g class="op-node is-active"><rect x="513" y="198" width="224" height="76" rx="10"/><text x="625" y="225" text-anchor="middle">Claude + web search</text><text class="op-sub" x="625" y="245" text-anchor="middle">comp review, comp questions,</text><text class="op-sub" x="625" y="261" text-anchor="middle">report sections, lessons</text></g>
+            <g class="op-node"><rect x="765" y="198" width="220" height="76" rx="10"/><text x="875" y="225" text-anchor="middle">Document builders</text><text class="op-sub" x="875" y="245" text-anchor="middle">workbook, comp support,</text><text class="op-sub" x="875" y="261" text-anchor="middle">Word report on the template</text></g>
+            <g class="op-store"><rect x="15" y="330" width="970" height="56" rx="10"/><text x="500" y="354" text-anchor="middle">Snowflake</text><text class="op-sub" x="500" y="372" text-anchor="middle">auction sales · asking prices · past appraisals · jobs, lines and values · comp decisions and reasons · reviews</text></g>
+            <g class="op-node is-done"><rect x="15" y="432" width="300" height="64" rx="10"/><text x="165" y="459" text-anchor="middle">Scheduled collectors</text><text class="op-sub" x="165" y="478" text-anchor="middle">auction results and dealer listings</text></g>
+            <g class="op-node is-done"><rect x="350" y="432" width="300" height="64" rx="10"/><text x="500" y="459" text-anchor="middle">Past appraisal loader</text><text class="op-sub" x="500" y="478" text-anchor="middle">final values, checked against the report</text></g>
+            <g class="op-node is-loop"><rect x="685" y="432" width="300" height="64" rx="10"/><text x="835" y="459" text-anchor="middle">Learning loop</text><text class="op-sub" x="835" y="478" text-anchor="middle">appraisers’ reasons become assistant rules</text></g>
+            <text class="op-foot" x="15" y="528">Every suggestion, review and reason is saved with its line, so a value can be traced back to the sales behind it.</text>
+            <text class="op-foot" x="15" y="550">GitHub Actions runs the tests on each pull request and releases on merge.</text>
+            <g class="op-legend" transform="translate(660 540)"><rect class="k-py" x="0" y="0" width="12" height="12" rx="3"/><text x="18" y="10">Python</text><rect class="k-ag" x="76" y="0" width="12" height="12" rx="3"/><text x="94" y="10">Model</text><rect class="k-sc" x="146" y="0" width="12" height="12" rx="3"/><text x="164" y="10">Scheduled</text><rect class="k-hu" x="242" y="0" width="12" height="12" rx="3"/><text x="260" y="10">Person</text></g>
+          </svg>
+        </div>
+        <ol class="visually-hidden" id="appraisal-system-description">
+          <li>The appraiser works in a single-page app that talks to a FastAPI service on Azure App Service, behind Microsoft sign-in.</li>
+          <li>The service has four parts: a value engine, a background worker, Claude with web search, and the document builders.</li>
+          <li>The background worker runs valuations through the value engine and sends reviews, questions and drafts to Claude.</li>
+          <li>All four read and write one Snowflake database holding auction sales, asking prices, past appraisals, jobs, values, comp decisions and reviews.</li>
+          <li>Scheduled collectors add auction results and dealer listings.</li>
+          <li>A loader adds each job’s final values to past appraisals after signing, checked against the signed report.</li>
+          <li>A daily learning loop turns the reasons appraisers typed into rules the assistant follows.</li>
+        </ol>
+      </figure>
+      <ol class="pipeline op-mechanics" role="list">
+        <li><span class="pipeline-number" aria-hidden="true">01</span><strong>The customer’s list becomes lines</strong><p>The reader opens a spreadsheet whatever its columns are called and shows which ones it used. Where a wrong guess would change a value, such as a meter that could be hours or miles, it asks, and nothing is saved until the appraiser confirms.</p></li>
+        <li><span class="pipeline-number" aria-hidden="true">02</span><strong>Each line is valued from records</strong><p>A background worker runs every line through the value engine. It ranks auction sales by how closely they match the machine, sets aside outliers, and reads dealer asking prices and the firm’s past appraisals. Each line gets a suggested value and an evidence score from one to five that says what limits it.</p></li>
+        <li><span class="pipeline-number" aria-hidden="true">03</span><strong>Claude gives a second read</strong><p>On request, Claude gets the machine, its comps, the evidence score and the appraisal history, and can search the web. It has to answer through a tool call with a fixed shape: a verdict and a reason for each comp, and the pages it relied on. That is what lets the screen link every cited sale and source. Its progress shows on the page while it works.</p></li>
+        <li><span class="pipeline-number" aria-hidden="true">04</span><strong>The appraiser decides</strong><p>Keeping a comp, setting one aside with a reason, and typing a value all save on their own. The appraiser’s figure is stored beside the suggestion with who entered it, and the job check lists the lines that are thinly supported or that moved away from the suggestion without a note.</p></li>
+        <li><span class="pipeline-number" aria-hidden="true">05</span><strong>The documents come from the same records</strong><p>The workbook, the comp support file and the Word report are built from the job’s lines. The report’s conclusions of value are the line totals, written into the firm’s own Word template with the letter, the sections and the equipment list.</p></li>
+        <li><span class="pipeline-number" aria-hidden="true">06</span><strong>Reasons become rules</strong><p>Once a day the assistant reads the reasons appraisers typed when they overruled it and turns them into short rules, each kept with the words and the machine it came from. The rules join the reviewer’s instructions as a new version, so the next job starts from what the last one taught.</p></li>
+      </ol>
+    </section>
+    <dl class="story">
+      <div><dt class="mono">The requirement</dt><dd>A suggested value an appraiser can check. Every figure had to trace back to named sales, and the appraiser’s own judgment had to stay on record beside it.</dd></div>
+      <div><dt class="mono">What I built</dt><dd>A single-page app over the firm’s existing data: the list reader, the evidence score, comp decisions with reasons, the review and question tools, the job check, the exports and the report step. It is plain JavaScript modules on a FastAPI service, with Snowflake as the only store.</dd></div>
+      <div><dt class="mono">Why an agent, not a model</dt><dd>The scope called for an agent layer in place of a machine-learning model. Rules over real sales give a number with its evidence attached. Claude’s job is to challenge that evidence, not to set the value.</dd></div>
+    </dl>
+    <nav class="case-pagination" aria-label="Other case studies">
+      <a href="#orchestrator"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg><span><span class="mono">Previous</span><span class="direction-title">Coding Agent Orchestrator</span></span></a>
       <a href="#marketing" class="next"><span><span class="mono">Next project</span><span class="direction-title">Marketing attribution</span></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></a>
     </nav>
   </article>
   <article class="wrap case-study workflow-study" id="programs" aria-labelledby="programs-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">05 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">05 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Workflow architecture</p><h1 class="case-title" id="programs-title" tabindex="-1">Program definitions</h1><p class="case-lede">Adding a specialty used to mean building new Salesforce objects, fields, and flows. I built a workflow engine that reads each practice’s stages, tasks, and automation rules from versioned Salesforce records. A general first visit and a gynecologic surgery pathway now run on that same engine.</p></div>
       <figure class="case-figure">
@@ -1570,7 +1693,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study workflow-study" id="remote-weight-monitoring" aria-labelledby="remote-weight-monitoring-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">14 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">15 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Patient experience</p><h1 class="case-title" id="remote-weight-monitoring-title" tabindex="-1">Remote weight monitoring in Salesforce</h1><p class="case-lede">After a patient steps on a Withings scale at home, their latest weight and recent history appear in a secure patient portal built on Salesforce Experience Cloud. The patient and the practice work from the same measurement record.</p></div>
       <figure class="case-figure">
@@ -1602,7 +1725,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study workflow-study" id="marketing" aria-labelledby="marketing-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">12 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">13 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Practice growth</p><h1 class="case-title" id="marketing-title" tabindex="-1">Marketing attribution</h1></div>
       <p class="case-lede">When a prospect submits an Experience Site form, Salesforce saves the UTM parameters on the prospect record. The campaign and ad set IDs from those parameters link the prospect’s outcome to ad spend imported on a schedule.</p>
@@ -1618,13 +1741,13 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
       </picture>
     </section>
     <nav class="case-pagination" aria-label="Other case studies">
-      <a href="#orchestrator"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg><span><span class="mono">Previous</span><span class="direction-title">Coding Agent Orchestrator</span></span></a>
+      <a href="#equipment-appraisal"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg><span><span class="mono">Previous</span><span class="direction-title">Equipment appraisal workbench</span></span></a>
       <a href="#email-activity" class="next"><span><span class="mono">Next project</span><span class="direction-title">Real-time email activity monitoring</span></span><svg class="icon" aria-hidden="true"><use href="#arrow-right"/></svg></a>
     </nav>
   </article>
 
   <article class="wrap case-study workflow-study" id="email-activity" aria-labelledby="email-activity-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">13 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">14 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Sales engagement</p><h1 class="case-title" id="email-activity-title" tabindex="-1">Real-time email activity monitoring</h1><p class="case-lede">I integrated Nylas email tracking into Salesforce so reps could see, in real time, when a recipient opened a message, clicked a link, or replied. Each event appeared on the lead or opportunity associated with the email.</p></div>
       <figure class="case-figure">
@@ -1656,7 +1779,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study workflow-study" id="guided-selling" aria-labelledby="guided-selling-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">08 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">08 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">Sales engagement</p><h1 class="case-title" id="guided-selling-title" tabindex="-1">Guided Selling</h1><p class="case-lede">An admin could define which sales records qualified for outreach, what should happen next, and who should do the work. Guided Selling put that playbook into practice inside Salesforce. I was a technical lead from launch through the product’s first $1 million in annual recurring revenue.</p></div>
       <figure class="case-figure">
@@ -1694,7 +1817,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
   </article>
 
   <article class="wrap case-study workflow-study" id="gis-link" aria-labelledby="gis-link-title">
-    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">15 / 15</span></nav>
+    <nav class="case-breadcrumb" aria-label="Case study location"><a class="text-link" href="#work"><svg class="icon" aria-hidden="true"><use href="#arrow-left"/></svg> All projects</a><span class="mono">16 / 16</span></nav>
     <header class="case-hero">
       <div><p class="mono case-kicker">GIS · Sitetracker GIS Link</p><h1 class="case-title" id="gis-link-title" tabindex="-1">GIS Link</h1><p class="case-lede">I worked alongside the CTO and the company’s first engineering hire to build GIS Link, a new product line. Network planners could bring a fiber route from ArcGIS into Salesforce, where deployment teams could see the design and sync changes from the field back to the planners’ map.</p></div>
       <figure class="case-figure">
@@ -1755,6 +1878,16 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
     });
     dialog.addEventListener("close", () => body.replaceChildren());
   })();
+</script>
+
+<script>
+  document.querySelector(".appraisal-chapters").addEventListener("click", event => {
+    const button = event.target.closest("[data-t]");
+    if (!button) return;
+    const video = document.querySelector(".appraisal-demo video");
+    video.currentTime = Number(button.dataset.t);
+    video.play();
+  });
 </script>
 
 <footer class="site-footer"><div class="wrap footer-inner"><span>Nicholas Zozaya · Engineering portfolio</span></div></footer>
