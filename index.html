@@ -90,6 +90,7 @@ main{display:block}
 .site-footer{border-top:1px solid var(--line);color:var(--muted)}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:76px;font-size:.78rem}
 .footer-inner a{font-weight:800;display:inline-flex;gap:7px;align-items:center}
+@media(max-width:560px){.footer-inner{align-items:flex-start;flex-direction:column;justify-content:center;gap:9px;padding-block:20px}}
 .footer-inner a:hover,.text-link:hover{text-decoration:underline;text-underline-offset:4px}
 .case-study{padding-block:31px 82px}
 .case-breadcrumb{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:25px;border-bottom:1px solid var(--line);color:var(--muted)}
@@ -2255,7 +2256,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
 })();
 </script>
 
-<footer class="site-footer"><div class="wrap footer-inner"><span>Nicholas Zozaya · Engineering portfolio</span></div></footer>
+<footer class="site-footer"><div class="wrap footer-inner"><span>Nicholas Zozaya · Engineering portfolio</span><a href="https://cloudaya-consulting.web.app/#assessment" rel="noopener noreferrer" target="_blank">Salesforce Release Review <span aria-hidden="true">↗</span></a></div></footer>
 <script>
 (function () {
   "use strict";
