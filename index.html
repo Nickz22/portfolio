@@ -641,7 +641,7 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
 <link rel="stylesheet" href="companies.css">
 <style id="appraisal-study">
 .appraisal-demo video{aspect-ratio:1440/1000}
-#chatbot-1-4{scroll-margin-top:24px}
+#chatbot-1-4,#marketing-roi{scroll-margin-top:24px}
 #chatbot-1-4 video{aspect-ratio:8/5}
 .video-chapters{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0}
 .video-chapters button{display:inline-flex;align-items:baseline;gap:8px;font:inherit;font-size:.84rem;line-height:1.2;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
@@ -1283,11 +1283,12 @@ body{font-size:15px;letter-spacing:-.011em;font-feature-settings:"cv01","ss03"}
         <li><button type="button" data-t="359"><span class="mono">5:59</span>Delivery in Gmail</button></li>
       </ol>
     </section>
-    <section class="chatbot-demo" aria-labelledby="chatbot-demo-title">
-      <header class="five9-section-head"><div><p class="mono">Command recording · /marketing-roi</p><h2 id="chatbot-demo-title">From question to scorecard</h2></div><p>A practice can see what it spent on ads. The harder question is which channel brought patients into a program and how far they got.</p></header>
+    <section class="chatbot-demo" id="marketing-roi" aria-labelledby="chatbot-demo-title">
+      <header class="five9-section-head"><div><p class="mono">/marketing-roi · Narrated demo · 26 sec · CC</p><h2 id="chatbot-demo-title">From question to scorecard</h2></div><p>A practice can see what it spent on ads. The harder question is which channel brought patients into a program and how far they got.</p></header>
       <video controls playsinline preload="metadata" poster="assets/chatbot/scratch-roi.jpg" aria-label="Marketing ROI command running in a Salesforce scratch org with fictional campaign and enrollment data">
-        <source src="assets/chatbot/scratch-roi.mp4" type="video/mp4">
-        <a href="assets/chatbot/scratch-roi.mp4">Open the scratch-org recording</a>
+        <source src="assets/chatbot/marketing-roi-narrated.mp4" type="video/mp4">
+        <track kind="captions" src="assets/chatbot/marketing-roi-narrated.vtt" srclang="en" label="English">
+        <a href="assets/chatbot/marketing-roi-narrated.mp4">Open the Marketing ROI recording</a>
       </video>
       <p class="evidence-note">Scratch org · Mock data. Meta cost less per enrollment ($180 vs. $225 for Google). Google cost less per completed program ($450 vs. $540 for Meta).</p>
     </section>
