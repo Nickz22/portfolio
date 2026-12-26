@@ -1,0 +1,321 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:04.610
+Every Friday, somebody asks me
+where our pipeline stands.
+
+00:00:05.000 --> 00:00:07.585
+Here's how I answer that in Salesforce.
+
+00:00:07.620 --> 00:00:12.140
+I open the chat and ask,
+“What's our open pipeline by stage?”
+
+00:00:14.180 --> 00:00:17.840
+$761,500.
+
+00:00:18.110 --> 00:00:21.430
+The biggest share is
+in Negotiation and Review.
+
+00:00:22.230 --> 00:00:24.110
+I can check the math right here.
+
+00:00:24.140 --> 00:00:29.360
+It added up 34 open opportunities,
+using only records I can see.
+
+00:00:31.230 --> 00:00:33.875
+So which deals are in negotiation?
+
+00:00:33.910 --> 00:00:38.290
+I click that bar, and the opportunities
+behind it come up underneath.
+
+00:00:40.900 --> 00:00:44.680
+Here's Summit Valley. $94,000.
+
+00:00:44.960 --> 00:00:47.970
+One click takes me to the
+opportunity in Salesforce,
+
+00:00:48.000 --> 00:00:50.850
+where I can check the amount
+and the close date.
+
+00:00:52.330 --> 00:00:54.980
+Say I just got off the phone with Bayside.
+
+00:00:55.010 --> 00:00:59.375
+Their deal went from $42,000 to $55,000.
+
+00:00:59.410 --> 00:01:01.620
+I'll save that in Salesforce.
+
+00:01:01.900 --> 00:01:06.345
+Back in the chat, I can refresh the chart
+without asking the question again.
+
+00:01:06.380 --> 00:01:07.990
+Watch the proposal bar.
+
+00:01:08.020 --> 00:01:11.110
+It just went up by $13,000.
+
+00:01:11.910 --> 00:01:15.510
+I check this every Friday,
+so I'll pin it to my board.
+
+00:01:17.530 --> 00:01:19.960
+Next week, I can pull
+up the latest numbers
+
+00:01:19.990 --> 00:01:22.430
+without digging through this conversation.
+
+00:01:24.430 --> 00:01:26.940
+How many of our bigger deals did we win?
+
+00:01:26.970 --> 00:01:29.610
+I'll build a funnel
+by describing the steps.
+
+00:01:29.640 --> 00:01:31.710
+Start with all opportunities,
+
+00:01:31.740 --> 00:01:35.980
+keep the ones over $10,000,
+then count the wins.
+
+00:01:37.050 --> 00:01:38.790
+We started with 60.
+
+00:01:38.820 --> 00:01:41.590
+47 cleared $10,000.
+
+00:01:41.620 --> 00:01:45.060
+Of those, 14 were marked Closed Won.
+
+00:01:47.500 --> 00:01:50.410
+This is a question our team asks a lot.
+
+00:01:50.950 --> 00:01:54.240
+I'll save it as a shortcut called /funnel.
+
+00:01:55.950 --> 00:01:58.550
+There's one part I want to leave open.
+
+00:01:59.280 --> 00:02:01.820
+Sometimes I want this month's numbers.
+
+00:02:01.850 --> 00:02:04.080
+Other times I want the whole quarter.
+
+00:02:05.380 --> 00:02:08.710
+So I'll have it ask
+for a date range each time.
+
+00:02:11.750 --> 00:02:16.630
+Now, if I go into Settings and open
+Slash commands, there's my funnel.
+
+00:02:18.730 --> 00:02:21.660
+I can share it with the rest
+of the team from here.
+
+00:02:23.320 --> 00:02:27.140
+I'll give it a short description
+so people know which deals count.
+
+00:02:28.240 --> 00:02:32.060
+Deals over $10,000, through Closed Won.
+
+00:02:32.120 --> 00:02:35.180
+When I publish this,
+I'm sharing the question.
+
+00:02:35.770 --> 00:02:40.220
+Each person who runs it gets an answer
+based on the records they can see.
+
+00:02:42.060 --> 00:02:44.700
+Watch what happens when I type a slash.
+
+00:02:45.120 --> 00:02:48.950
+There's the team command,
+and I can read the whole question.
+
+00:02:50.360 --> 00:02:53.280
+I'll switch from this
+month to this quarter.
+
+00:02:54.500 --> 00:02:56.490
+See how the wording changes?
+
+00:02:56.710 --> 00:02:58.120
+Now I'll run it.
+
+00:03:01.370 --> 00:03:06.090
+22 deals this quarter.
+Four were wins over $10,000.
+
+00:03:06.570 --> 00:03:08.520
+Now I'll follow up with Priya.
+
+00:03:08.550 --> 00:03:12.650
+On her contact page,
+I type the at sign and select her.
+
+00:03:14.220 --> 00:03:18.800
+I ask for a visit next Monday,
+from 2 to 3 in the afternoon.
+
+00:03:20.120 --> 00:03:22.150
+Before I put that on the calendar,
+
+00:03:22.180 --> 00:03:27.300
+I can check which Monday it picked,
+who the visit is with, and both times.
+
+00:03:30.620 --> 00:03:34.260
+I also need a reminder
+to call Priya next Monday.
+
+00:03:35.240 --> 00:03:40.495
+Here's the task. Monday went into the due
+date, and the subject stays short.
+
+00:03:40.530 --> 00:03:42.810
+I'll click Create Task.
+
+00:03:43.100 --> 00:03:47.560
+From here I can open the record,
+or undo that last step.
+
+00:03:49.120 --> 00:03:51.210
+I can also ask by voice.
+
+00:03:51.240 --> 00:03:55.140
+I hold down Control, Shift,
+and Space, and ask,
+
+00:03:55.170 --> 00:03:58.320
+“How many opportunities
+are closing this quarter?”
+
+00:03:59.390 --> 00:04:02.330
+When I let go, it runs the question.
+
+00:04:02.600 --> 00:04:06.490
+22. That's the same number
+we saw in the funnel.
+
+00:04:07.070 --> 00:04:09.990
+I can change that shortcut
+next to the mic.
+
+00:04:12.020 --> 00:04:14.240
+Let's go back to the first chat.
+
+00:04:14.980 --> 00:04:19.090
+I want to send someone the exact
+chart we were looking at earlier.
+
+00:04:20.060 --> 00:04:22.480
+They don't need a Salesforce login.
+
+00:04:23.500 --> 00:04:26.040
+I can send it to an approved email domain,
+
+00:04:26.070 --> 00:04:29.360
+and the preview shows me
+exactly what they'll get.
+
+00:04:30.980 --> 00:04:33.080
+I'll send myself a copy, too.
+
+00:04:34.930 --> 00:04:37.080
+The email goes out in my name.
+
+00:04:37.110 --> 00:04:40.380
+The chat keeps a record
+of who I shared it with.
+
+00:04:42.440 --> 00:04:44.470
+Here's the copy that arrived.
+
+00:04:44.880 --> 00:04:49.090
+It shows the original total,
+before we changed the Bayside deal.
+
+00:04:51.080 --> 00:04:54.625
+For Friday's pipeline meeting,
+I want the latest numbers.
+
+00:04:54.660 --> 00:04:57.680
+So I'll schedule the chart
+I pinned to my board.
+
+00:04:59.100 --> 00:05:01.980
+I can pick the day and time,
+add the recipients,
+
+00:05:02.010 --> 00:05:04.460
+and check the email before I schedule it.
+
+00:05:07.220 --> 00:05:09.580
+They'll see the totals for each stage.
+
+00:05:09.610 --> 00:05:12.560
+The individual deals stay in Salesforce.
+
+00:05:13.230 --> 00:05:17.720
+The new total is $774,500.
+
+00:05:17.750 --> 00:05:20.740
+There's the extra $13,000 from Bayside.
+
+00:05:22.410 --> 00:05:24.570
+It's set for every Friday.
+
+00:05:25.020 --> 00:05:27.840
+If the meeting moves,
+I can change the schedule,
+
+00:05:27.870 --> 00:05:30.600
+pause it, or stop sending it altogether.
+
+00:05:31.760 --> 00:05:33.600
+Here's the first delivery.
+
+00:05:34.060 --> 00:05:38.980
+Each time it runs, the chart and the
+summary are built from that week's numbers.
+
+00:05:41.270 --> 00:05:44.770
+What if I ask for something
+outside Salesforce?
+
+00:05:45.300 --> 00:05:49.460
+For example, what's the industry
+average for missed appointments?
+
+00:05:51.000 --> 00:05:53.790
+It tells me it doesn't have that figure.
+
+00:05:54.020 --> 00:05:58.070
+It can help me work out our own
+no-show rate from the records we have.
+
+00:05:59.460 --> 00:06:02.330
+And here's the scheduled brief in Gmail.
+
+00:06:02.900 --> 00:06:04.930
+I changed one deal in Salesforce,
+
+00:06:04.960 --> 00:06:09.820
+and that $13,000 increase made
+it all the way to the inbox.
+
+00:06:10.500 --> 00:06:13.320
+Next Friday, it'll run again on its own.
