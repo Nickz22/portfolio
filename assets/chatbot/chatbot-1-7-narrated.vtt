@@ -1,0 +1,353 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.110
+Chatbot, one point two to one point seven: everything new.
+
+2
+00:00:05.710 --> 00:00:07.760
+First, ask about your data.
+
+3
+00:00:08.190 --> 00:00:14.780
+Marcus asks how many open opportunities he has: eight, worth two hundred seventy-five thousand.
+
+4
+00:00:16.775 --> 00:00:22.485
+Every read runs as the person asking, so he only sees what his own access allows.
+
+5
+00:00:22.885 --> 00:00:28.265
+A ranking: Dana leads with five hundred thousand, then Leah, then Marcus.
+
+6
+00:00:28.665 --> 00:00:33.625
+The question is plain words: no report or filter had to be built first.
+
+7
+00:00:34.025 --> 00:00:37.435
+Ask for a chart, and it is drawn from the same records.
+
+8
+00:00:38.862 --> 00:00:42.572
+Each bar is a live total from this org's own records.
+
+9
+00:00:42.972 --> 00:00:48.062
+How this was worked out shows what was added up, the filters, and how many records.
+
+10
+00:00:49.934 --> 00:00:57.074
+Click a bar to list its records: five deals in negotiation, each a link to the Salesforce record itself.
+
+11
+00:00:58.298 --> 00:01:03.258
+Marcus asks the chatbot to raise his hydrotherapy deal to eighty-five thousand.
+
+12
+00:01:03.658 --> 00:01:06.598
+A change waits on a card until he confirms it.
+
+13
+00:01:08.509 --> 00:01:16.589
+Refresh reads the figures again: chart and table show three hundred seventy-five thousand, the old wording marked as earlier.
+
+14
+00:01:16.989 --> 00:01:20.149
+Pin it, and it waits on your board, ready to refresh.
+
+15
+00:01:24.036 --> 00:01:26.576
+Next, bring a record into the question.
+
+16
+00:01:27.096 --> 00:01:37.026
+New in one point seven: type an at sign and part of any name. Nora Fitz finds Nora Fitzgerald, a contact Marcus has never opened.
+
+17
+00:01:37.426 --> 00:01:42.636
+The search runs with his own access, so records he cannot open are never found.
+
+18
+00:01:44.396 --> 00:01:48.126
+The record goes with the question: no need to say who she is.
+
+19
+00:01:48.526 --> 00:01:54.676
+Lakeshore Employers Alliance: one open deal, the surgery navigator, at fifty thousand.
+
+20
+00:01:55.076 --> 00:01:58.836
+On a record page, the at sign offers that record first.
+
+21
+00:02:02.191 --> 00:02:09.341
+Summarize it: two open deals worth a hundred and ten thousand, two open cases, and the next task.
+
+22
+00:02:09.741 --> 00:02:12.111
+All of it from records Marcus can see.
+
+23
+00:02:15.885 --> 00:02:22.145
+Ask for a new referral lead, and it is created at once. The card shows exactly what was saved.
+
+24
+00:02:22.545 --> 00:02:26.885
+Show all fields lists everything that was saved, and he owns it.
+
+25
+00:02:27.285 --> 00:02:31.205
+If it was a mistake, Undo takes it back, to the Recycle Bin.
+
+26
+00:02:31.605 --> 00:02:34.505
+Next: several things in one question.
+
+27
+00:02:34.995 --> 00:02:42.785
+Two letters after the at sign find an account. Add two more, and one question compares them: Zephyr won the most.
+
+28
+00:02:46.668 --> 00:02:55.128
+List views and reports are found by name from any page. With nothing typed, the at sign lists what Marcus opened last.
+
+29
+00:02:55.528 --> 00:03:01.648
+Three letters find the list of twenty twenty-five wins over fifty thousand: thirty deals.
+
+30
+00:03:04.148 --> 00:03:10.768
+On a report page, it reads past the first page: the smallest three are the last of three hundred.
+
+31
+00:03:13.531 --> 00:03:19.411
+The list view and the report are read as the person asking: what they may see, and nothing more.
+
+32
+00:03:19.811 --> 00:03:21.661
+Saved reports, by name.
+
+33
+00:03:22.129 --> 00:03:31.009
+An at sign and one word find any report you can open. Pick it, and it runs: twenty-four leads, eight from the Lakeview website.
+
+34
+00:03:33.509 --> 00:03:38.189
+Follow-ups stay with it: three website leads have not been contacted yet.
+
+35
+00:03:38.589 --> 00:03:39.359
+Commands.
+
+36
+00:03:40.559 --> 00:03:46.029
+A slash opens the list: your own commands, ready-made starters, and the team's.
+
+37
+00:03:46.429 --> 00:03:51.249
+How many deals did we win last month? Four, for a hundred and eighty thousand.
+
+38
+00:03:52.840 --> 00:03:59.370
+Save as command turns the question into a shortcut, and marks last month as the part to ask each time.
+
+39
+00:03:59.770 --> 00:04:03.370
+A saved command stays yours unless it is shared with the team.
+
+40
+00:04:05.870 --> 00:04:12.660
+Now slash won asks for the period. Last quarter: seven, for three hundred and fifty thousand.
+
+41
+00:04:15.160 --> 00:04:18.280
+One saved question now answers for any period.
+
+42
+00:04:20.780 --> 00:04:27.000
+Team commands are listed apart. This one comes from Dana, and shows its words before anything is sent.
+
+43
+00:04:28.480 --> 00:04:33.810
+Open cases by origin: eight by phone, six from the web, four by email.
+
+44
+00:04:34.210 --> 00:04:35.370
+Ask by voice.
+
+45
+00:04:36.174 --> 00:04:44.384
+Hold Control, Shift and Space anywhere in Salesforce. The chat opens and listens, and the words arrive as they are spoken.
+
+46
+00:04:44.784 --> 00:04:50.304
+Let go, and nothing is sent until Enter. Eight open cases came in by phone.
+
+47
+00:04:50.704 --> 00:04:54.944
+The menu beside the microphone changes the keys, or switches them off.
+
+48
+00:04:55.344 --> 00:04:57.834
+Share by email, and scheduled briefs.
+
+49
+00:04:58.303 --> 00:05:06.433
+Share by email sends an answer to the domains your admin allows. This demo org can't send mail, and the chatbot says so first.
+
+50
+00:05:06.833 --> 00:05:12.483
+The preview is the email itself: it goes in your name, and a record of who got it is kept.
+
+51
+00:05:13.583 --> 00:05:20.423
+A scheduled brief sends it again on the days you pick, read fresh each time with your access, totals only.
+
+52
+00:05:22.923 --> 00:05:29.293
+It goes out in your name, every email is recorded, and you or an admin can stop it at any time.
+
+53
+00:05:29.693 --> 00:05:32.573
+Here both are cancelled, so nothing goes out.
+
+54
+00:05:32.973 --> 00:05:35.503
+The Glossary, new in one point seven.
+
+55
+00:05:36.012 --> 00:05:44.652
+Dana defines the words her team uses. A big deal is an opportunity in proposal or negotiation, worth over fifty thousand.
+
+56
+00:05:48.509 --> 00:05:55.229
+Any of these takes several stages at once, and the count beside the conditions updates as she goes: six.
+
+57
+00:05:59.049 --> 00:06:07.949
+She chooses the fields that come back with the term, in her team's words: amount becomes deal size, and close date is the date it is measured on.
+
+58
+00:06:11.849 --> 00:06:21.349
+Other words, like major deal, reach the same term. A key payer is an insurer that is a customer or partner, with revenue over thirty million.
+
+59
+00:06:25.187 --> 00:06:29.097
+Key payer goes only to people with the Intake Team permission set.
+
+60
+00:06:32.874 --> 00:06:39.084
+Switch an object off in Object access, and its terms say so, with a link back to the setting.
+
+61
+00:06:42.559 --> 00:06:50.049
+Marcus asks how many big deals came from the Lakeview website, by stage: three, two of them in proposal.
+
+62
+00:06:50.449 --> 00:06:55.799
+The term is matched by code, without a model; only then does the model get its meaning.
+
+63
+00:06:56.199 --> 00:07:00.729
+How this was worked out names the term, and marks each filter that came from it.
+
+64
+00:07:04.031 --> 00:07:10.071
+List them, and the table brings the fields Dana chose: amount, stage and close date.
+
+65
+00:07:12.571 --> 00:07:18.911
+People can teach their own words in the chat. A key clinic is a healthcare partner in Portland: four.
+
+66
+00:07:21.169 --> 00:07:24.329
+The chatbot saves it for Marcus alone, and says so.
+
+67
+00:07:26.829 --> 00:07:35.279
+Change the meaning later, and the term follows: Portland or Seattle makes seven. The card shows what it was, and what it is now.
+
+68
+00:07:35.679 --> 00:07:37.899
+Undo puts the old meaning back.
+
+69
+00:07:39.109 --> 00:07:40.079
+Your chats.
+
+70
+00:07:41.069 --> 00:07:45.159
+Search finds words inside your chats, not just in their titles.
+
+71
+00:07:47.659 --> 00:07:49.499
+Pin a chat to keep it at the top.
+
+72
+00:07:51.999 --> 00:07:54.499
+Delete one, and Undo brings it back.
+
+73
+00:07:57.429 --> 00:08:04.669
+Under every answer: helpful or not, ask again, edit the question, save it as a command, or share it.
+
+74
+00:08:08.418 --> 00:08:12.938
+Edit the question, phone to email, and it is answered again: four.
+
+75
+00:08:15.438 --> 00:08:17.098
+No need to type it all again.
+
+76
+00:08:20.582 --> 00:08:22.112
+Finally, the admin.
+
+77
+00:08:22.552 --> 00:08:30.742
+Dana is the admin. Object access sets what the chatbot may do with each object: off, totals only, or full.
+
+78
+00:08:31.142 --> 00:08:43.762
+Object access sits on top of Salesforce's own sharing. Every read already runs as the person asking, so profiles, permission sets, sharing rules and field-level security apply first.
+
+79
+00:08:44.162 --> 00:08:53.532
+These settings can only narrow that: off, totals only, or full. They never show anyone more than Salesforce already lets them see.
+
+80
+00:08:54.189 --> 00:09:05.159
+Same question, two people: Dana counts twenty-four cases, Marcus twenty. A sharing rule shares the open ones; closed cases stay with their owners.
+
+81
+00:09:05.559 --> 00:09:07.829
+She sets cases to totals only.
+
+82
+00:09:11.274 --> 00:09:19.314
+Now a request to list web cases gets a count, six, and no records. That suits sensitive objects, like patients.
+
+83
+00:09:23.161 --> 00:09:32.581
+Features switches on sharing, briefs, reports, record search, actions, dictation, starters and the Glossary, each on its own.
+
+84
+00:09:35.081 --> 00:09:38.351
+Many ship switched off: the admin chooses.
+
+85
+00:09:39.214 --> 00:09:44.684
+Usage shows the questions asked each day, which features were used, and what went wrong.
+
+86
+00:09:45.084 --> 00:09:54.224
+Spend is in settings too: what the chatbot costs, by day, by person and by model. The admin decides who else can see it.
+
+87
+00:09:54.624 --> 00:09:56.834
+A period picker changes the span.
+
+88
+00:10:00.634 --> 00:10:05.854
+Every name and figure here is invented. That is Chatbot one point seven.
